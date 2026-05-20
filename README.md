@@ -207,6 +207,6 @@ This ensures proper reading order for mixed Arabic/English documents.
 
 ---
 
-## 🙋 Author
+## Author
 
 **Nabil** — [@Nabillco](https://github.com/Nabillco)
