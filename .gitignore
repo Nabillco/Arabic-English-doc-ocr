@@ -1,0 +1,9 @@
+test data/
+__pycache__/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.zip
+*.rar
+*.7z
